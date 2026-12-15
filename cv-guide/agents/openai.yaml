@@ -1,0 +1,4 @@
+interface:
+  display_name: "CV Guide"
+  short_description: "Combine Astra and Opus feedback into one stronger CV"
+  default_prompt: "Use $cv-guide to show what needs fixing and give me one revised CV."
